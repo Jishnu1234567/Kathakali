@@ -1,0 +1,77 @@
+{
+  "_note": "Subset of the Navarasa (nine classical emotions) used in Kathakali facial expression. Descriptions are simplified for a real-time coaching tool. Facial-expression recognition is the least mature part of this platform - geometric heuristics over MediaPipe FaceMesh, not a trained/validated classifier - so treat rasa detection as an approximate coaching aid, not a grading system.",
+  "rasas": [
+    {
+      "id": "shanta",
+      "name": "Shanta",
+      "sanskrit": "शान्त",
+      "supported_by_rule_engine": true,
+      "description": "Peace and serenity - a calm, relaxed face with soft eyes, level eyebrows and a neutral, closed mouth.",
+      "correction_tip": "Relax your face - soften your eyebrows, let your eyes rest naturally, and keep your lips gently closed."
+    },
+    {
+      "id": "hasya",
+      "name": "Hasya",
+      "sanskrit": "हास्य",
+      "supported_by_rule_engine": true,
+      "description": "Joy and laughter - a bright expression with the corners of the mouth lifted into a smile.",
+      "correction_tip": "Try smiling - lift the corners of your mouth and let your eyes brighten."
+    },
+    {
+      "id": "karuna",
+      "name": "Karuna",
+      "sanskrit": "करुण",
+      "supported_by_rule_engine": true,
+      "description": "Sorrow and compassion - the mouth corners droop and the eyebrows draw slightly together.",
+      "correction_tip": "Let the corners of your mouth droop downward and gently lower your eyebrows, as if about to weep."
+    },
+    {
+      "id": "raudra",
+      "name": "Raudra",
+      "sanskrit": "रौद्र",
+      "supported_by_rule_engine": true,
+      "description": "Anger and fury - eyebrows drawn down and together, eyes narrowed, mouth held tight.",
+      "correction_tip": "Furrow your eyebrows down and together, narrow your eyes, and press your lips firmly."
+    },
+    {
+      "id": "adbhuta",
+      "name": "Adbhuta",
+      "sanskrit": "अद्भुत",
+      "supported_by_rule_engine": true,
+      "description": "Wonder and amazement - eyebrows raised high, eyes wide, mouth open as if astonished.",
+      "correction_tip": "Raise your eyebrows high, widen your eyes, and let your mouth fall open in amazement."
+    },
+    {
+      "id": "shringara",
+      "name": "Shringara",
+      "sanskrit": "श्रृंगार",
+      "supported_by_rule_engine": false,
+      "description": "Love and beauty - a soft, admiring gaze with a gentle, warm expression.",
+      "correction_tip": "Soften your gaze and let a gentle, warm expression settle on your face. Requires the trained model for reliable recognition."
+    },
+    {
+      "id": "veera",
+      "name": "Veera",
+      "sanskrit": "वीर",
+      "supported_by_rule_engine": false,
+      "description": "Heroism and courage - a confident, upright expression with a steady, determined gaze.",
+      "correction_tip": "Hold a steady, determined gaze with a confident, upright bearing. Requires the trained model for reliable recognition."
+    },
+    {
+      "id": "bhayanaka",
+      "name": "Bhayanaka",
+      "sanskrit": "भयानक",
+      "supported_by_rule_engine": false,
+      "description": "Fear - wide eyes, raised eyebrows, and a tense, drawn-back expression.",
+      "correction_tip": "Widen your eyes, raise your eyebrows, and pull back as if startled. Requires the trained model for reliable recognition."
+    },
+    {
+      "id": "bibhatsa",
+      "name": "Bibhatsa",
+      "sanskrit": "बीभत्स",
+      "supported_by_rule_engine": false,
+      "description": "Disgust - a scrunched nose and curled upper lip.",
+      "correction_tip": "Scrunch your nose and curl your upper lip, as if reacting to something unpleasant. Requires the trained model for reliable recognition."
+    }
+  ]
+}

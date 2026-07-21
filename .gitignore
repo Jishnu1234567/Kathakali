@@ -1,0 +1,16 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+backend/.env
+
+# Training artifacts / data (large or user-recorded; keep repo light)
+backend/app/data/training_samples.csv
+backend/app/data/history_store.json
+backend/app/models/*.pt
+backend/app/models/labels.json
+
+# Node
+frontend/node_modules/
+frontend/dist/

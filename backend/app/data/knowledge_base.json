@@ -1,0 +1,148 @@
+{
+  "_note": "Mudra set based on the Asamyukta Hasta (single-hand gesture) tradition described in the Hastalakshanadeepika, as commonly referenced in Kathakali pedagogy. Descriptions are simplified for audience-facing interpretation. For academic submission, cross-check meanings with a Kalamandalam syllabus or a qualified Kathakali instructor before treating them as authoritative.",
+  "mudras": [
+    {
+      "id": "pataka",
+      "name": "Pataka",
+      "sanskrit": "पताक",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": true,
+      "description": "All four fingers extended and held together with the thumb bent across the palm, forming a flat 'flag' shape.",
+      "correction_tip": "Extend the thumb, index, middle, ring and little fingers all together and hold them straight, palm flat like a flag.",
+      "meanings": ["beginning of a scene", "forest", "river", "cloud", "denial", "the number one"],
+      "story_usage": "One of the most frequently used mudras; often marks the start of a narrative passage or denotes flowing/expansive things like forests and rivers."
+    },
+    {
+      "id": "mushti",
+      "name": "Mushti",
+      "sanskrit": "मुष्टि",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": true,
+      "description": "All fingers and the thumb folded firmly into a closed fist.",
+      "correction_tip": "Curl all five fingers into a tight closed fist.",
+      "meanings": ["firmness", "grip", "steadiness", "holding a weapon"],
+      "story_usage": "Used to depict grasping an object firmly, strength, or a resolute stance."
+    },
+    {
+      "id": "shikharam",
+      "name": "Shikharam",
+      "sanskrit": "शिखर",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": true,
+      "description": "A closed fist with the thumb raised upward, resembling a mountain peak.",
+      "correction_tip": "Make a fist, then raise your thumb straight up like a mountain peak.",
+      "meanings": ["bow (weapon)", "pillar", "husband", "argument", "the sound of a bell"],
+      "story_usage": "Commonly used when referring to a spouse or to depict holding a bow-like object."
+    },
+    {
+      "id": "kartarimukham",
+      "name": "Kartarimukham",
+      "sanskrit": "कर्तरीमुख",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": true,
+      "description": "Index and middle fingers extended apart like scissor blades, ring finger and pinky folded, thumb resting over them.",
+      "correction_tip": "Extend only your index and middle fingers apart like scissor blades; fold the ring and little fingers, and tuck the thumb in.",
+      "meanings": ["scissors", "opposition", "conflict", "lightning", "separation"],
+      "story_usage": "Used to depict cutting, opposing forces, or two contrasting ideas/characters."
+    },
+    {
+      "id": "soochi",
+      "name": "Soochi",
+      "sanskrit": "सूची",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": true,
+      "description": "Only the index finger extended straight, all other fingers folded into the palm.",
+      "correction_tip": "Extend only your index finger straight out; fold the thumb, middle, ring and little fingers.",
+      "meanings": ["the number one", "pointing", "solitude", "a needle"],
+      "story_usage": "Used for pointing at a person/object, or to indicate singularity."
+    },
+    {
+      "id": "mukulam",
+      "name": "Mukulam",
+      "sanskrit": "मुकुल",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": true,
+      "description": "All fingertips brought together with the thumb to a point, like an unopened flower bud.",
+      "correction_tip": "Bring all five fingertips together to a point, like a flower bud about to open.",
+      "meanings": ["a flower bud", "offering", "eating", "a fruit"],
+      "story_usage": "Used to depict flowers, offerings to deities, or the act of eating."
+    },
+    {
+      "id": "katakamukham",
+      "name": "Katakamukham",
+      "sanskrit": "कटकमुख",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": true,
+      "description": "Thumb and index fingertip touching to form a ring, while the middle, ring and little fingers remain extended.",
+      "correction_tip": "Touch your thumb tip and index fingertip together to form a small ring; keep the middle, ring and little fingers extended.",
+      "meanings": ["holding a flower", "wearing an ornament", "calling someone", "picking an object"],
+      "story_usage": "Used when a character picks up a small object, a flower, or beckons someone."
+    },
+    {
+      "id": "chatura",
+      "name": "Chatura",
+      "sanskrit": "चतुर",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": true,
+      "description": "Four fingers extended together while the thumb is folded across the palm.",
+      "correction_tip": "Extend the index, middle, ring and little fingers together, and fold the thumb flat across the palm.",
+      "meanings": ["cleverness", "gold", "a small amount", "musk", "sandalwood"],
+      "story_usage": "Used to depict cleverness/wit, or precious and fragrant substances."
+    },
+    {
+      "id": "kapitham",
+      "name": "Kapitham",
+      "sanskrit": "कपित्थ",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": false,
+      "description": "Fingers curled toward the thumb which presses against the folded index finger, resembling a wood-apple.",
+      "correction_tip": "Curl your fingers toward the thumb, pressing the thumb against a folded index finger, like cupping a small wood-apple.",
+      "meanings": ["Lakshmi (goddess)", "a wood-apple", "certain deities", "a specific type of embrace"],
+      "story_usage": "Frequently used in devotional contexts to refer to specific deities. Requires the trained model for reliable recognition."
+    },
+    {
+      "id": "hamsapaksham",
+      "name": "Hamsapaksham",
+      "sanskrit": "हंसपक्ष",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": false,
+      "description": "Similar to Pataka but the ring finger is bent, resembling a swan's wing.",
+      "correction_tip": "Hold your hand like Pataka, but bend only the ring finger slightly, like a swan's folded wing.",
+      "meanings": ["a swan", "the sacred thread", "coral", "auspiciousness"],
+      "story_usage": "Used to depict swans or auspicious/sacred objects. Requires the trained model for reliable recognition."
+    },
+    {
+      "id": "ardhachandran",
+      "name": "Ardhachandran",
+      "sanskrit": "अर्धचंद्रन",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": false,
+      "description": "Fingers extended together with the thumb stretched apart, forming a crescent moon shape.",
+      "correction_tip": "Extend your fingers together, then stretch the thumb outward and apart, forming a crescent-moon curve.",
+      "meanings": ["half-moon", "throat", "waist", "a plate", "the sky"],
+      "story_usage": "Used to depict round or crescent objects and specific body parts. Requires the trained model for reliable recognition."
+    },
+    {
+      "id": "trishulam",
+      "name": "Trishulam",
+      "sanskrit": "त्रिशूल",
+      "category": "asamyukta_hasta",
+      "supported_by_rule_engine": false,
+      "description": "Thumb and little finger folded while index, middle and ring fingers are extended apart, resembling a trident.",
+      "correction_tip": "Fold the thumb and little finger; extend the index, middle and ring fingers apart like the three points of a trident.",
+      "meanings": ["trident", "Shiva", "three of something"],
+      "story_usage": "Used to refer to Lord Shiva or trident-shaped objects. Requires the trained model for reliable recognition."
+    },
+    {
+      "id": "anjali",
+      "name": "Anjali (Samyukta)",
+      "sanskrit": "अंजलि",
+      "category": "samyukta_hasta",
+      "supported_by_rule_engine": false,
+      "description": "Both palms joined together in a namaste-like gesture.",
+      "correction_tip": "Bring both palms together in front of your chest, like a namaste greeting.",
+      "meanings": ["salutation", "prayer", "greeting", "reverence"],
+      "story_usage": "A two-hand (samyukta) gesture used for greeting, prayer, or paying respects; planned for a future two-hand recognition pipeline."
+    }
+  ]
+}

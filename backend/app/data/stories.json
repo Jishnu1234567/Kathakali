@@ -1,0 +1,66 @@
+{
+  "_note": "These are illustrative practice sequences authored for this demo platform to showcase the story-tracking mechanism (mudra sequence -> narrated subtitle). They are NOT verified excerpts from the classical Kathakali repertoire (Attakatha) - do not present them as authentic classical stories. Each story's first step uses a distinct mudra so the engine can auto-detect which story is being performed from the first confident gesture.",
+  "stories": [
+    {
+      "id": "traveler_river",
+      "title": "Practice Story: The Traveler and the River",
+      "disclaimer": "Illustrative demo sequence, not a verified classical repertoire piece.",
+      "steps": [
+        {
+          "mudra_id": "pataka",
+          "rasa_id": "shanta",
+          "subtitle": "A traveler stands before a great river, calm and unhurried."
+        },
+        {
+          "mudra_id": "soochi",
+          "rasa_id": "adbhuta",
+          "subtitle": "He points toward something glimmering on the far bank, eyes wide with wonder."
+        },
+        {
+          "mudra_id": "mukulam",
+          "rasa_id": "hasya",
+          "subtitle": "Delighted, he imagines picking a flower blooming there."
+        },
+        {
+          "mudra_id": "katakamukham",
+          "rasa_id": "hasya",
+          "subtitle": "He reaches out and gently plucks the flower, smiling."
+        },
+        {
+          "mudra_id": "chatura",
+          "rasa_id": "shanta",
+          "subtitle": "Clever and content, he tucks it away and continues his journey."
+        }
+      ],
+      "summary": "The Traveler and the River - a short practice story of wonder and simple joy."
+    },
+    {
+      "id": "warriors_resolve",
+      "title": "Practice Story: The Warrior's Resolve",
+      "disclaimer": "Illustrative demo sequence, not a verified classical repertoire piece.",
+      "steps": [
+        {
+          "mudra_id": "mushti",
+          "rasa_id": "raudra",
+          "subtitle": "A warrior clenches his fist, anger rising before the battle."
+        },
+        {
+          "mudra_id": "shikharam",
+          "rasa_id": "raudra",
+          "subtitle": "He grips his bow, ready to fight for what he believes is right."
+        },
+        {
+          "mudra_id": "kartarimukham",
+          "rasa_id": "raudra",
+          "subtitle": "Two forces clash - blades cross like scissors in the air."
+        },
+        {
+          "mudra_id": "soochi",
+          "rasa_id": "shanta",
+          "subtitle": "At last he lowers his weapon, pointing the way to peace."
+        }
+      ],
+      "summary": "The Warrior's Resolve - a short practice story of conflict and resolution."
+    }
+  ]
+}
